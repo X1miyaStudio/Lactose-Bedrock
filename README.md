@@ -11,12 +11,6 @@
 
 > **Credits:** Original concept & author — **Senior_Mixsily** (`Author`); Bedrock Edition port & maintenance by **X1miyaStudio** (`Maintainer`).
 
-[![RealisticNode — 10% Off with code X1MIYA](https://x1miyastudio.github.io/assets/partners/realisticnode_837x80.png)](https://realisticnode.com/x1miya)
-
-*Hosting partner (Affiliate link): Get **10% off** your Minecraft server with **[RealisticNode](https://realisticnode.com/x1miya)** — use promo code **X1MIYA** after clicking the link!*
-
----
-
 ## Key Features
 
 - **Per-Player Lactose Physiology:** Drinking Milk Buckets or eating vanilla Cake triggers mild, moderate, or severe reactions depending on your personal tolerance (`0–100%`) and spam cooldown.

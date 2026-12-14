@@ -11,12 +11,6 @@
 
 > **Авторство:** оригинальный автор — **Senior_Mixsily** (`Author`); порт на Bedrock Edition и поддержка — **X1miyaStudio** (`Maintainer`).
 
-[![RealisticNode — Скидка 10% по промокоду X1MIYA](https://x1miyastudio.github.io/assets/partners/realisticnode_837x80.png)](https://realisticnode.com/x1miya)
-
-*Партнёр по хостингу (партнёрская ссылка / Affiliate): получи **скидку 10%** на сервер Minecraft в **[RealisticNode](https://realisticnode.com/x1miya)** — перейди по ссылке и введи промокод **X1MIYA**!*
-
----
-
 ## Возможности
 
 - **Личная физиология игрока:** обычное ведро молока и ванильный торт вызывают реакции разной силы в зависимости от вашей толерантности (`0–100%`) и частоты употребления.
