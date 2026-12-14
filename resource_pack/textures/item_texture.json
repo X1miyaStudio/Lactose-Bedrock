@@ -1,0 +1,12 @@
+{
+  "resource_pack_name": "x1miya_lactose",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "x1miya_lactose_free_milk": {
+      "textures": "textures/items/lactose_free_milk"
+    },
+    "x1miya_lactose_free_cake": {
+      "textures": "textures/items/lactose_free_cake"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "§bLactose Intolerance §7(BP) §8| X1miyaStudio",
+    "description": "Per-player milk digestion, dynamic lactose tolerance, 3 difficulty modes, and craftable Lactose-Free Milk & Cake. Original by Senior_Mixsily, Bedrock port by X1miyaStudio.",
+    "uuid": "8d3e5a70-9f1c-4b23-a450-50a5c5d00001",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      90
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "8d3e5a70-9f1c-4b23-a450-50a5c5d00002",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "8d3e5a70-9f1c-4b23-a450-50a5c5d00003",
+      "version": [
+        1,
+        0,
+        0
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "8d3e5a70-9f1c-4b23-a450-50a5c5d00004",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.1.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.0.0"
+    }
+  ]
+}

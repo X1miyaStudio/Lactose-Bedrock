@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "§bLactose Intolerance §7(RP) §8| X1miyaStudio",
+    "description": "Custom Lactose-Free Milk & Cake pixel-art icons and EN/RU localization by Senior_Mixsily & X1miyaStudio.",
+    "uuid": "8d3e5a70-9f1c-4b23-a450-50a5c5d00004",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      90
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "8d3e5a70-9f1c-4b23-a450-50a5c5d00005",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}
